@@ -5,4 +5,5 @@
 .emacs.d/network-security.data
 .emacs.d/.lsp-session-v1
 .emacs.d/projects
+.emacs.d/tramp
 Brewfile.lock.json

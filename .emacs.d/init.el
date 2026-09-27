@@ -1,4 +1,4 @@
-;;; init.el --- thekuwayama
+;;; init.el --- thekuwayama  -*- lexical-binding: t -*-
 ;;; Commentary
 ;;; Code:
 
@@ -114,7 +114,7 @@
 
 (use-package flycheck-rust)
 
-(add-to-list 'exec-path (expand-file-name "$HOME/.cargo/bin"))
+(add-to-list 'exec-path (expand-file-name "~/.cargo/bin"))
 
 ;;; ts
 (use-package web-mode

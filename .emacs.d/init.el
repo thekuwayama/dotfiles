@@ -25,6 +25,9 @@
 (set-language-environment 'Japanese)
 (prefer-coding-system 'utf-8)
 
+;;; reload buffers automatically when files change on disk
+(global-auto-revert-mode 1)
+
 
 
 ;;; package

@@ -57,5 +57,8 @@ export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:"$(brew --prefix openssl)/lib/pkgconfig"
 # java
 export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 
+# haskell
+export PATH="$HOME/.ghcup/bin:$PATH"
+
 # aqua
 export PATH="$(aqua root-dir)/bin:$PATH"

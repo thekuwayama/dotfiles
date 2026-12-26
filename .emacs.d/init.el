@@ -138,6 +138,7 @@
   :commands (lsp lsp-deferred)
   :custom
   (lsp-rust-server 'rust-analyzer)
+  (lsp-rust-analyzer-server-command '("rustup" "run" "stable" "rust-analyzer"))
   (lsp-enable-file-watchers nil)
   (lsp-file-watch-threshold 2000))
 
